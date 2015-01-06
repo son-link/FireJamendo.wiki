@@ -1,15 +1,14 @@
 ## Translate
-Translate FireJamendo is too easy.
-The data folder contains the locations. For add another location you need create another *.properties where * is the prefix for location (es for Spanish, en for English, etc), or open an existing file as template.
+Translating FireJamendo is very easy.
+The `data` folder contains the available languages. In order to add another location you need to create another file named `*.properties`, where `*` is the code for each language (`es` for Spanish, `en` for English, and so on), or open an existing file as a template.
 
-For example:
+The text after **=** is the string to translate. For example:
 
 > stream_error = An error occurred while getting the stream.
 
-The string after **=** is the string to translate. For example:
-> stream_error = Ocurrió un error al obtener el stream
+Its equivalent Spanish translation would be:
 
-is the string for translate to Spanish.
+> stream_error = Ocurrió un error al obtener la transmisión
 
-## Submit translate
-For submit new translation, or update exixting you neeed make a fork of the proyect, add or edit location, pull changes and send pull merge. If you know how to do it, read [this guide](https://help.github.com/articles/merging-a-pull-request/).
+## Submit a translation
+To submit a new translation (or update a existing one), you need to fork the project, add or edit location, pull changes and send pull merge. If you know how to do it, read [this guide](https://help.github.com/articles/merging-a-pull-request/).
