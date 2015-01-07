@@ -8,7 +8,7 @@ The text after **=** is the string to translate. For example:
 
 Its equivalent Spanish translation would be:
 
-> stream_error = Ocurrió un error al obtener la transmisión
+> stream_error = Ocurrió un error al obtener el stream
 
 ## Submit a translation
 To submit a new translation (or update a existing one), you need to fork the project, add or edit location, pull changes and send pull merge. If you know how to do it, read [this guide](https://help.github.com/articles/merging-a-pull-request/).
