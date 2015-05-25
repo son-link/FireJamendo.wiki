@@ -1,4 +1,11 @@
 ## Translate
+### Weblate
+[Weblate](http://www.weblate.org) is a web based translation tool with version control integration. I upload to [Opensfift](https://www.openshift.com/) and use is very easy.
+Firts you need create a account or sign up use your Facebook, Google and/or Github account. It top menu click on Proyects and after FireJamendo and FireJamendo again on the proyect page. You can edit any location or add another.
+
+[Go to Weblate](http://weblate-firejamendo.rhcloud.com)
+
+### Manual
 Translating FireJamendo is very easy.
 The `data` folder contains the available languages. In order to add another location you need to create another file named `*.properties`, where `*` is the code for each language (`es` for Spanish, `en` for English, and so on), or open an existing file as a template.
 
