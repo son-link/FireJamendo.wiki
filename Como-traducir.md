@@ -17,6 +17,30 @@ Su equivalente en español seria:
 
 > stream_error = Ocurrió un error al obtener el stream
 
+### manifest.webapp
+Este fichero contiene la información de la app, como nombre versión, permisos, etc. Esta información es la que se muestra en el Firefox Marketplace
+El array location contiene esta información en cada uno de los idiomas.
+Por ejemplo:
+```json
+		"es": {
+			"name": "FireJamendo",
+			"description": "Reproductor de Jamendo para Firefox OS y para navegador Firefox",
+			"permissions": {
+				"systemXHR": {
+					"description":"Necesario para acceder a la API de Jamendo"
+				},
+				"backgroundservice": {
+					"description": "Necesario para que FireJamendo se siga ejecutando en segundo plano"
+				},
+					"audio-channel-content": {
+					"description": "Necesario para que FireJamendo siga reproduciendo la música en segundo plano"
+				},
+				"desktop-notification": {
+					"description": "Necesario para mostrar las notificaciones"
+				}
+			}
+		}
+```
 ## Subir la traducción
 Para subir la nueva traducción (o actualizar una existente), necesitas crear un fork de este proyecto, añadir o editar la traducción, subir los cambios y enviar una autorización para mezclar los cambios. Si no sabes como hacerlo lee [esta guia](https://help.github.com/articles/merging-a-pull-request/).
 
