@@ -19,7 +19,7 @@ Its equivalent Spanish translation would be:
 
 ### manifest.webapp
 This file contain the app information as name, version, permissions, etc. This info is show on the Firefox Marketplace.
-The locales array contain the app and permissions description.
+The location array containing this information in each of the languages.
 for example:
 ```json
 		"es": {
