@@ -17,5 +17,30 @@ Its equivalent Spanish translation would be:
 
 > stream_error = Ocurrió un error al obtener el stream
 
+### manifest.webapp
+This file contain the app information as name, version, permissions, etc. This info is show on the Firefox Marketplace.
+The locales array contain the app and permissions description.
+for example:
+```json
+		"es": {
+			"name": "FireJamendo",
+			"description": "Reproductor de Jamendo para Firefox OS y para navegador Firefox",
+			"permissions": {
+				"systemXHR": {
+					"description":"Necesario para acceder a la API de Jamendo"
+				},
+				"backgroundservice": {
+					"description": "Necesario para que FireJamendo se siga ejecutando en segundo plano"
+				},
+					"audio-channel-content": {
+					"description": "Necesario para que FireJamendo siga reproduciendo la música en segundo plano"
+				},
+				"desktop-notification": {
+					"description": "Necesario para mostrar las notificaciones"
+				}
+			}
+		}
+```
+
 ## Submit a translation
 To submit a new translation (or update a existing one), you need to fork the project, add or edit location, pull changes and send pull merge. If you know how to do it, read [this guide](https://help.github.com/articles/merging-a-pull-request/).
